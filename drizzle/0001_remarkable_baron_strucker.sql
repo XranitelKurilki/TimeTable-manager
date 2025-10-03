@@ -1,0 +1,1 @@
+ALTER TABLE `classes` ADD `subject_norms` text DEFAULT '{}' NOT NULL;
